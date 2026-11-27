@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/eb0f43dd-4d22-48c6-a76e-ad5e28b41afe" alt="Taliyah Harvey" width="100%">
 </p>
 
-### hi, i'm tj
+### Hi, I'm Taliyah
 
 USC senior designing and building human-centered products. B.S. in Arts, Technology and the Business of Innovation at Iovine and Young, M.S. in Product Development Engineering at Viterbi.
 
