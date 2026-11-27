@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/eb0f43dd-4d22-48c6-a76e-ad5e28b41afe" alt="Taliyah Harvey" width="100%">
+  <img src="https://github.com/user-attachments/assets/36f47220-9172-4f55-a1c3-3e2d355ecaea" alt="Taliyah Harvey" width="100%">
 </p>
 
 ### Hi, I'm Taliyah
