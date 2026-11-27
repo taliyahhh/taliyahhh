@@ -6,7 +6,7 @@
 
 USC senior designing and building human-centered products. B.S. in Arts, Technology and the Business of Innovation at Iovine and Young, M.S. in Product Development Engineering at Viterbi.
 
-### featured work
+### Featured Work
 
 | | |
 |:--|:--|
@@ -17,7 +17,7 @@ USC senior designing and building human-centered products. B.S. in Arts, Technol
 | **[Memory Mind](https://github.com/AditeeKore/HackSC_24)**<br><sub>HackSC 2024 · Most Creative, Accessibility</sub> | Turns study notes into mnemonic songs. I led the team and gave the pitch. |
 | **[PILOTforce](https://github.com/Tofuwang45/PILOTforce)**<br><sub>Salesforce Futureforce hackathon · top 4 of 36</sub> | An AI onboarding agent. I defined the product vision. |
 
-### say hi
+### Connect With Me
 
 <p>
   <a href="https://taliyahharvey.com"><img src="https://img.shields.io/badge/portfolio-taliyahharvey.com-ffd200?style=flat-square&labelColor=0b0b0b" alt="Portfolio: taliyahharvey.com"></a>
